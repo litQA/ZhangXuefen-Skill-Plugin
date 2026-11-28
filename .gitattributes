@@ -1,2 +1,8 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Keep the vendored skill byte-identical on checkout (upstream uses LF).
+skills/zhangxuefeng-perspective/*.md text eol=lf
+skills/zhangxuefeng-perspective/**/*.md text eol=lf
+skills/zhangxuefeng-perspective/LICENSE text eol=lf
+skills/zhangxuefeng-perspective/.gitignore text eol=lf

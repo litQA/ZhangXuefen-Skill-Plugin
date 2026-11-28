@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "张雪峰视角",
+    "description": "把张雪峰视角 skill 打包进 DSH：启用后在输入框输入 /zhangxuefeng-perspective，或直接说「用张雪峰的视角看看」即可调用。插件代码只注册本地 skill，不联网、不调用模型；skill 需要查数据时使用会话自己的工具。禁用插件后新会话不再提供该 skill。回答基于公开资料推断，非本人观点。"
+  }
+}

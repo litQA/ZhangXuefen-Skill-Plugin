@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Zhang Xuefeng perspective",
+    "description": "Bundles the Zhang Xuefeng perspective skill into DSH. After enabling, type /zhangxuefeng-perspective or ask in Zhang Xuefeng's voice. The plugin code only registers local skill files: it makes no network or model calls, and any research uses the session's own tools. Disabling it removes the skill from new sessions. Answers are inferred from public material, not the real person."
+  }
+}

@@ -1,0 +1,7 @@
+# Bundle layer for dsh-zhangxuefeng-skill.
+#
+# `name` must equal the package name exactly: the loader resolves it as a bare
+# module from the profile's node_modules. `id` is the settings namespace.
+- insert:
+    - id: zhangxuefeng-skill
+      name: dsh-zhangxuefeng-skill
